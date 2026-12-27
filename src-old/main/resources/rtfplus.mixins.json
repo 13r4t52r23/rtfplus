@@ -1,0 +1,8 @@
+{
+	"required": true,
+	"package": "com.jacob.rtfplus.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["HeightmapMixin", "ClimateModuleMixin", "BiomeSourceMixin", "ChunkMapMixin", "TreeFeatureMixin", "DecorationMixin"],
+	"client": ["BisectedPageAccessor", "SurfacePageMixin", "CavePageMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,16 @@
+plugins {
+	id 'java-library'
+	id 'net.neoforged.moddev' version '2.0.78'
+}
+
+version = '0.4.0'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+	version = '21.1.201'
+}
+
+dependencies {
+	// the unmodified ReTerraForged NeoForge jar, to compile against
+	compileOnly fileTree('libs') { include '*.jar' }
+}

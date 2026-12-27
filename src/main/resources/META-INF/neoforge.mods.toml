@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="LGPL-3.0-only"
+
+[[mixins]]
+config="rtfplus.mixins.json"
+
+[[mods]]
+modId="rtfplus"
+version="0.4.0"
+displayName="RTF Plus"
+
+[[dependencies.rtfplus]]
+modId="reterraforged"
+type="required"
+versionRange="[0.0.45,)"
+ordering="AFTER"
+side="BOTH"
